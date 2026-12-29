@@ -266,6 +266,8 @@ footer .caixa{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-co
 <div><h3>O site fica no meu nome?</h3><p>Sim, domínio e conta ficam com você.</p></div>
 <div><h3>Já tenho site, dá para melhorar?</h3><p>Me manda o link que eu olho.</p></div>
 <div><h3>A demonstração vira sistema?</h3><p>Pode virar, combinado e cobrado à parte.</p></div>
+<div><h3>Quem escreve os textos?</h3><p>Eu escrevo com você, a partir da nossa conversa.</p></div>
+<div><h3>Preciso pagar algo todo mês?</h3><p>Domínio é pago por ano. Se houver outro custo, você sabe antes de começar.</p></div>
 </div>
 </div>
 </section>
@@ -313,23 +315,28 @@ marca(0);
 
 var campos=['faz','pergunta','tempo'].map(function(id){return document.getElementById(id)});
 var balao=document.getElementById('balao'),erro=document.getElementById('erro');
-function mensagem(){
-  var v=campos.map(function(c){return c.value.trim()||'...'});
-  return 'Oi, Eli! Vi seu site e quero um assim.\n\nO que faço: '+v[0]+'\nO que meu cliente mais pergunta: '+v[1]+'\nO que toma meu tempo: '+v[2];
+function mensagem(previa){
+  var rotulos=['O que faço: ','O que meu cliente mais pergunta: ','O que toma meu tempo: '],linhas=[];
+  campos.forEach(function(c,i){
+    var v=c.value.trim()||(previa&&i===0?'...':'');
+    if(v)linhas.push(rotulos[i]+v);
+  });
+  return 'Oi, Eli! Vi seu site e quero um assim.\n\n'+linhas.join('\n');
 }
+var faz=campos[0],aberto=0;
 campos.forEach(function(c){c.addEventListener('input',function(){
-  balao.textContent=mensagem();
-  if(c.value.trim()){c.removeAttribute('aria-invalid');erro.textContent=''}
+  balao.textContent=mensagem(true);
+  if(c===faz&&c.value.trim()){c.removeAttribute('aria-invalid');erro.textContent=''}
 })});
 document.getElementById('form').addEventListener('submit',function(e){
   e.preventDefault();
-  var vazios=campos.filter(function(c){return !c.value.trim()});
-  campos.forEach(function(c){c.setAttribute('aria-invalid',vazios.indexOf(c)>-1)});
-  if(vazios.length){erro.textContent='Preencha os três campos para abrir o WhatsApp.';vazios[0].focus();return}
-  erro.textContent='';
+  if(!faz.value.trim()){faz.setAttribute('aria-invalid','true');erro.textContent='Diga o que você faz para abrir o WhatsApp.';faz.focus();return}
+  faz.removeAttribute('aria-invalid');erro.textContent='';
+  if(Date.now()-aberto<1000)return; /* clique repetido não abre várias abas */
+  aberto=Date.now();
   window.open('https://wa.me/5511974717097?text='+encodeURIComponent(mensagem()),'_blank','noopener');
 });
-balao.textContent=mensagem();
+balao.textContent=mensagem(true);
 })();
 </script>
 </body>
