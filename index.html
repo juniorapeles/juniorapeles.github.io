@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="pt-BR" data-p="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eli Junior: sites com demonstração que funciona</title>
+<meta name="description" content="Sites com demonstração que funciona, feitos para a sua área: advocacia, vídeo, bar e música. Abra e teste.">
+<link rel="canonical" href="https://juniorapeles.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Seu cliente testa antes de te chamar.">
+<meta property="og:description" content="Sites com demonstração que funciona, feitos para a sua área.">
+<meta property="og:url" content="https://juniorapeles.github.io/">
+<meta property="og:image" content="https://juniorapeles.github.io/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+<style>
+:root{--fundo:#F6F5F2;--tinta:#17181C;--suave:#4B4D55;--linha:#DEDCD5;--branco:#FFF}
+/* destaque do projeto aberto: botão, texto sobre o botão, texto colorido no fundo claro, grifo */
+html[data-p="0"]{--acc:#14213D;--sobre:#FFF;--cor:#1E3A8A;--grifo:#CBD8FA}
+html[data-p="1"]{--acc:#FF5A36;--sobre:#14100E;--cor:#AD2F14;--grifo:#FFD0C4}
+html[data-p="2"]{--acc:#0E4A32;--sobre:#FFF;--cor:#0E4A32;--grifo:#FFD966}
+html[data-p="3"]{--acc:#661B36;--sobre:#FFF;--cor:#661B36;--grifo:#F6CBD6}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:400 18px/1.55 'Schibsted Grotesk',system-ui,sans-serif;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol{margin:0}
+h1{font-weight:800;font-size:clamp(38px,4.6vw,64px);line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+h3{font-weight:800;font-size:clamp(21px,2.4vw,26px);line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cor);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.caixa{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border:2px solid var(--acc);border-radius:10px;background:transparent;color:var(--tinta);font:600 17px/1.2 'Schibsted Grotesk',system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .25s,border-color .25s,color .25s}
+.cheio{background:var(--acc);color:var(--sobre)}
+.btn:hover{filter:brightness(1.08)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+.marca{font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}
+header .btn{min-height:48px;padding:8px 18px}
+
+.topo{display:grid;gap:32px;padding-top:8px;padding-bottom:64px}
+.topo>*{min-width:0}
+.sub{margin-top:16px;font-size:clamp(18px,1.7vw,21px);color:var(--suave);max-width:34ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.acoes .btn{flex:1 1 140px;max-width:220px;padding-left:12px;padding-right:12px}@media(max-width:400px){.acoes .btn{font-size:16px}}
+@media(min-width:980px){.topo{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;min-height:calc(100vh - 80px);min-height:calc(100svh - 80px);padding-bottom:40px}}
+
+#projetos{scroll-margin-top:16px}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:18px;background:var(--branco);box-shadow:0 30px 60px -40px rgba(23,24,28,.45),0 0 0 1px var(--linha)}
+.trilho::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;position:relative}
+.palco{position:relative;aspect-ratio:100/64;container-type:inline-size;overflow:hidden}
+.s0 .palco{background:#14213D}
+.s1 .palco{background:#FF5A36}
+.s2 .palco{background:#0E4A32;box-shadow:inset 0 -10px 0 #F7B500}
+.s3 .palco{background:#4A1025}
+.pc{position:absolute;left:5%;top:8%;width:80%;border-radius:8px;overflow:hidden;background:#E9E8E4;box-shadow:0 18px 36px -12px rgba(0,0,0,.55)}
+.barra{display:flex;gap:5px;padding:6px 9px}
+.barra i{width:7px;height:7px;border-radius:50%;background:#A9A79F}
+.pc img,.cel img{width:100%;height:auto}
+.cel{position:absolute;right:4%;bottom:7%;width:21%;border:4px solid #0B0B0D;border-radius:14px;overflow:hidden;background:#0B0B0D;box-shadow:0 18px 36px -10px rgba(0,0,0,.6)}
+.cel img{border-radius:9px}
+.legenda{display:flex;flex-direction:column;gap:12px;flex:1;padding:18px 20px 20px}
+.linha{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.area{font-weight:600;font-size:16px;color:var(--suave)}
+.selo{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:#FFF1B8;color:#3D3000;border:1px solid #E5C94A}
+.legenda .btn{margin-top:auto;align-self:flex-start}
+.s0 .btn{--acc:#14213D;--sobre:#FFF}.s1 .btn{--acc:#FF5A36;--sobre:#14100E}.s2 .btn{--acc:#0E4A32;--sobre:#FFF}.s3 .btn{--acc:#661B36;--sobre:#FFF}
+@media(min-width:620px){.legenda{display:grid;grid-template-columns:1fr auto;column-gap:20px;align-items:end;align-content:start}.linha{grid-column:1/-1;justify-content:flex-start}.legenda .btn{margin:0;align-self:end}}
+.controles{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px}
+.seta{width:52px;height:52px;padding:0;border-radius:50%}
+.conta{min-width:72px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.nota{margin-top:8px;text-align:center;font-size:14px;color:var(--suave)}
+
+section.bloco{padding:72px 0;border-top:1px solid var(--linha)}
+.intro{margin-top:12px;color:var(--suave);max-width:52ch}
+h2::after{content:"";display:block;width:56px;height:8px;margin-top:14px;border-radius:4px;background:var(--acc);transition:background-color .25s}
+
+.ideia{display:grid;gap:32px;margin-top:32px}
+.ideia>*{min-width:0}
+@media(min-width:860px){.ideia{grid-template-columns:1fr 1fr;gap:56px}}
+form{display:flex;flex-direction:column;gap:18px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600}
+input{width:100%;min-height:52px;padding:12px 14px;border:1px solid #85837B;border-radius:10px;background:var(--branco);color:var(--tinta);font:400 17px 'Schibsted Grotesk',system-ui,sans-serif}
+input[aria-invalid="true"]{border:2px solid #B3261E}
+.erro{color:#9B1C16;font-weight:600;font-size:16px}
+.erro:empty{display:none}
+.previa{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.previa strong{font-size:15px;color:var(--suave)}
+.balao{white-space:pre-wrap;overflow-wrap:anywhere;background:#DCF8C6;color:#15220F;border-radius:14px 14px 4px 14px;padding:14px 16px;font-size:16px}
+.previa small{font-size:14px;color:var(--suave)}
+
+.vem{list-style:none;padding:0;margin-top:32px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.vem li{background:var(--branco);border:1px solid var(--linha);border-left:6px solid var(--acc);border-radius:10px;padding:18px 20px;font-weight:600;transition:border-color .25s}
+.passos{list-style:none;padding:0;margin-top:32px;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.passos b{display:block;font-size:56px;line-height:1;font-weight:800;color:var(--cor);margin-bottom:10px;transition:color .25s}
+.passos span{font-size:21px;font-weight:600}
+
+.quem{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:32px}
+.quem img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center 20%}
+.nome{font-size:22px;font-weight:800}
+.cnpj{font-size:16px;color:var(--suave)}
+.contatos{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.contatos .btn{border:1px solid var(--linha);background:var(--branco);color:var(--tinta)}
+
+.faq{display:grid;gap:28px 48px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.faq h3{font-size:21px;margin-bottom:6px}
+.faq p{color:var(--suave)}
+footer{padding:40px 0;border-top:1px solid var(--linha)}
+footer .caixa{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="caixa">
+<a class="marca" href="./">Eli Junior</a>
+<a class="btn" href="#quem">Contato</a>
+</header>
+<main>
+<div class="caixa topo">
+<div>
+<h1>Seu cliente testa antes de te chamar.</h1>
+<p class="sub">Crio sites com demonstração que funciona, feitos para a sua área.</p>
+<div class="acoes">
+<a class="btn cheio" href="#projetos" id="ver">Ver projetos</a>
+<a class="btn" href="#ideia">Quero um assim</a>
+</div>
+</div>
+<section id="projetos" aria-roledescription="carrossel" aria-label="Projetos demonstrativos">
+<div class="trilho" id="trilho" tabindex="0" aria-label="Projetos. Use as setas do teclado para trocar.">
+<article class="slide s0" role="group" aria-roledescription="slide" aria-label="1 de 4: Advocacia">
+<div class="palco">
+<div class="pc"><span class="barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="prints/advocacia-pc.webp" width="1280" height="800" alt="Projeto de advocacia no computador" draggable="false"></div>
+<div class="cel"><img src="prints/advocacia-cel.webp" width="480" height="960" alt="Projeto de advocacia no celular" draggable="false"></div>
+</div>
+<div class="legenda">
+<p class="linha"><span class="area">Advocacia</span><span class="selo">Projeto demonstrativo</span></p>
+<h3>O cliente chama à noite e fecha com outro.</h3>
+<a class="btn cheio" href="https://juniorapeles.github.io/escritorio-atende/" target="_blank" rel="noopener">Abrir e testar<span class="sr"> o projeto de advocacia (abre em outra aba)</span></a>
+</div>
+</article>
+<article class="slide s1" role="group" aria-roledescription="slide" aria-label="2 de 4: Videomaker">
+<div class="palco">
+<div class="pc"><span class="barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="prints/videomaker-pc.webp" width="1280" height="800" alt="Projeto de videomaker no computador" draggable="false" loading="lazy"></div>
+<div class="cel"><img src="prints/videomaker-cel.webp" width="480" height="960" alt="Projeto de videomaker no celular" draggable="false" loading="lazy"></div>
+</div>
+<div class="legenda">
+<p class="linha"><span class="area">Videomaker</span><span class="selo">Projeto demonstrativo</span></p>
+<h3>Orçamento toma o tempo da edição.</h3>
+<a class="btn cheio" href="https://juniorapeles.github.io/videomaker-atende/" target="_blank" rel="noopener">Abrir e testar<span class="sr"> o projeto de videomaker (abre em outra aba)</span></a>
+</div>
+</article>
+<article class="slide s2" role="group" aria-roledescription="slide" aria-label="3 de 4: Bar">
+<div class="palco">
+<div class="pc"><span class="barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="prints/bar-pc.webp" width="1280" height="800" alt="Projeto de bar no computador" draggable="false" loading="lazy"></div>
+<div class="cel"><img src="prints/bar-cel.webp" width="480" height="960" alt="Projeto de bar no celular" draggable="false" loading="lazy"></div>
+</div>
+<div class="legenda">
+<p class="linha"><span class="area">Bar</span><span class="selo">Projeto demonstrativo</span></p>
+<h3>O fiado se perde no caderninho.</h3>
+<a class="btn cheio" href="https://juniorapeles.github.io/bar-no-controle/" target="_blank" rel="noopener">Abrir e testar<span class="sr"> o projeto de bar (abre em outra aba)</span></a>
+</div>
+</article>
+<article class="slide s3" role="group" aria-roledescription="slide" aria-label="4 de 4: Músico">
+<div class="palco">
+<div class="pc"><span class="barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="prints/musico-pc.webp" width="1280" height="800" alt="Projeto de músico no computador" draggable="false" loading="lazy"></div>
+<div class="cel"><img src="prints/musico-cel.webp" width="480" height="960" alt="Projeto de músico no celular" draggable="false" loading="lazy"></div>
+</div>
+<div class="legenda">
+<p class="linha"><span class="area">Músico</span><span class="selo">Projeto demonstrativo</span></p>
+<h3>O cachê foi combinado de boca.</h3>
+<a class="btn cheio" href="https://juniorapeles.github.io/show-fechado/" target="_blank" rel="noopener">Abrir e testar<span class="sr"> o projeto de músico (abre em outra aba)</span></a>
+</div>
+</article>
+</div>
+<div class="controles">
+<button class="btn seta" type="button" id="antes" aria-label="Projeto anterior" aria-controls="trilho">&#8592;</button>
+<span class="conta" id="conta" aria-live="polite">1 de 4</span>
+<button class="btn seta" type="button" id="depois" aria-label="Próximo projeto" aria-controls="trilho">&#8594;</button>
+</div>
+<p class="nota">Criações minhas. Nomes e valores que aparecem são de exemplo.</p>
+</section>
+</div>
+
+<section class="bloco" id="ideia">
+<div class="caixa">
+<h2>Monte a sua ideia</h2>
+<p class="intro">Três respostas curtas viram uma mensagem pronta para o meu WhatsApp.</p>
+<div class="ideia">
+<form id="form" novalidate autocomplete="off">
+<label for="faz">O que você faz?<input id="faz" type="text" maxlength="200"></label>
+<label for="pergunta">O que seu cliente mais pergunta?<input id="pergunta" type="text" maxlength="200"></label>
+<label for="tempo">O que toma seu tempo?<input id="tempo" type="text" maxlength="200"></label>
+<p class="erro" id="erro" role="alert"></p>
+<button class="btn cheio" type="submit">Abrir no WhatsApp</button>
+</form>
+<div class="previa">
+<strong>Sua mensagem</strong>
+<p class="balao" id="balao"></p>
+<small>O site não envia nem salva nada. A mensagem só sai quando você tocar em enviar no WhatsApp.</small>
+</div>
+</div>
+</div>
+</section>
+
+<section class="bloco">
+<div class="caixa">
+<h2>O que vem no site</h2>
+<ul class="vem">
+<li>Texto na língua do seu cliente</li>
+<li>Demonstração da sua área</li>
+<li>Versão para celular</li>
+<li>Botão do WhatsApp</li>
+<li>Prévia bonita do link</li>
+</ul>
+</div>
+</section>
+
+<section class="bloco">
+<div class="caixa">
+<h2>Como trabalho</h2>
+<ol class="passos">
+<li><b aria-hidden="true">1</b><span>Você conta a dor.</span></li>
+<li><b aria-hidden="true">2</b><span>Eu monto a demonstração.</span></li>
+<li><b aria-hidden="true">3</b><span>Você aprova e eu publico.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="bloco" id="quem">
+<div class="caixa">
+<h2>Quem faz</h2>
+<div class="quem">
+<img src="eli.jpg" alt="Foto de Eli Francisco Apeles Junior" width="400" height="408" loading="lazy">
+<div>
+<p class="nome">Eli Francisco Apeles Junior</p>
+<p class="cnpj">CNPJ 57.080.565/0001-43</p>
+<div class="contatos">
+<a class="btn" href="https://wa.me/5511974717097?text=Oi%2C%20Eli!%20Vi%20seu%20site%20e%20quero%20um%20assim." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#fff" d="M8.4 7.2c.4-.4 1-.3 1.2.2l.9 2.1-.8 1.1c.9 1.8 2.3 3.1 4.1 3.9l.9-1.1 2.1 1c.4.2.4.8.1 1.4-.7 1.1-2 1.5-3.4 1.1-3-.9-5.400-3.300-6.300-6.3-.3-1.3.1-2.5 1.2-3.4z"/></svg>WhatsApp</a>
+<a class="btn" href="mailto:elijunior.apeles2005@gmail.com"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M2 8l4 3v9H3a1 1 0 0 1-1-1z"/><path fill="#34A853" d="M22 8l-4 3v9h3a1 1 0 0 0 1-1z"/><path fill="#EA4335" d="M6 11V6.5l6 4.5 6-4.5V11l-6 4.5z"/><path fill="#C5221F" d="M2 8V6.2C2 4.4 4.1 3.4 5.5 4.5l.5.4V11z"/><path fill="#FBBC04" d="M22 8V6.2c0-1.8-2.1-2.8-3.5-1.7l-.5.4V11z"/></svg>Gmail</a>
+<a class="btn" href="https://www.linkedin.com/in/develi/" target="_blank" rel="noopener me"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M5 9.500h3V19H5zM6.500 4.800a1.8 1.8 0 1 1 0 3.600 1.8 1.8 0 0 1 0-3.600zM10 9.500h2.900v1.3c.5-.9 1.6-1.5 3-1.5 2.4 0 3.100 1.500 3.100 3.900V19h-3v-5.200c0-1.2-.3-2-1.4-2-1.200 0-1.600.9-1.6 2.100V19h-3z"/></svg>LinkedIn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="bloco">
+<div class="caixa">
+<h2>Perguntas</h2>
+<div class="faq">
+<div><h3>Quanto custa?</h3><p>Valor e prazo por escrito antes de começar.</p></div>
+<div><h3>O site fica no meu nome?</h3><p>Sim, domínio e conta ficam com você.</p></div>
+<div><h3>Já tenho site, dá para melhorar?</h3><p>Me manda o link que eu olho.</p></div>
+<div><h3>A demonstração vira sistema?</h3><p>Pode virar, combinado e cobrado à parte.</p></div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="caixa">
+<span>Eli Francisco Apeles Junior · CNPJ 57.080.565/0001-43</span>
+<a class="btn cheio" href="#ideia">Quero um assim</a>
+</div>
+</footer>
+<script>
+(function(){
+var trilho=document.getElementById('trilho'),slides=trilho.children,conta=document.getElementById('conta'),atual=0,alvo=null,espera;
+var calmo=matchMedia('(prefers-reduced-motion: reduce)');
+function marca(i){
+  atual=i;
+  document.documentElement.setAttribute('data-p',i);
+  conta.textContent=(i+1)+' de '+slides.length;
+  for(var k=0;k<slides.length;k++)slides[k].inert=k!==i;
+}
+function ir(i){
+  i=(i+slides.length)%slides.length;
+  alvo=i;marca(i);
+  trilho.scrollTo({left:i*trilho.clientWidth,behavior:calmo.matches?'auto':'smooth'});
+}
+trilho.addEventListener('scroll',function(){
+  clearTimeout(espera);espera=setTimeout(function(){alvo=null},150);
+  if(alvo!==null)return;
+  var i=Math.round(trilho.scrollLeft/trilho.clientWidth);
+  if(i!==atual)marca(i);
+},{passive:true});
+trilho.addEventListener('pointerdown',function(){alvo=null});
+addEventListener('resize',function(){trilho.scrollLeft=atual*trilho.clientWidth});
+document.getElementById('antes').onclick=function(){ir(atual-1)};
+document.getElementById('depois').onclick=function(){ir(atual+1)};
+document.getElementById('projetos').addEventListener('keydown',function(e){
+  var i={ArrowLeft:atual-1,ArrowRight:atual+1,Home:0,End:slides.length-1}[e.key];
+  if(i===undefined||e.altKey||e.ctrlKey||e.metaKey)return;
+  e.preventDefault();
+  if(e.target.closest('.slide'))trilho.focus({preventScroll:true});
+  ir(i);
+});
+document.getElementById('ver').addEventListener('click',function(){trilho.focus({preventScroll:true})});
+marca(0);
+
+var campos=['faz','pergunta','tempo'].map(function(id){return document.getElementById(id)});
+var balao=document.getElementById('balao'),erro=document.getElementById('erro');
+function mensagem(){
+  var v=campos.map(function(c){return c.value.trim()||'...'});
+  return 'Oi, Eli! Vi seu site e quero um assim.\n\nO que faço: '+v[0]+'\nO que meu cliente mais pergunta: '+v[1]+'\nO que toma meu tempo: '+v[2];
+}
+campos.forEach(function(c){c.addEventListener('input',function(){
+  balao.textContent=mensagem();
+  if(c.value.trim()){c.removeAttribute('aria-invalid');erro.textContent=''}
+})});
+document.getElementById('form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var vazios=campos.filter(function(c){return !c.value.trim()});
+  campos.forEach(function(c){c.setAttribute('aria-invalid',vazios.indexOf(c)>-1)});
+  if(vazios.length){erro.textContent='Preencha os três campos para abrir o WhatsApp.';vazios[0].focus();return}
+  erro.textContent='';
+  window.open('https://wa.me/5511974717097?text='+encodeURIComponent(mensagem()),'_blank','noopener');
+});
+balao.textContent=mensagem();
+})();
+</script>
+</body>
+</html>
