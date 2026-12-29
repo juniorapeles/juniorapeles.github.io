@@ -50,7 +50,9 @@ header .btn{min-height:48px;padding:8px 18px}
 .sub{margin-top:16px;font-size:clamp(18px,1.7vw,21px);color:var(--suave);max-width:34ch}
 .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .acoes .btn{flex:1 1 140px;max-width:220px;padding-left:12px;padding-right:12px}@media(max-width:400px){.acoes .btn{font-size:16px}}
-@media(min-width:980px){.topo{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;min-height:calc(100vh - 80px);min-height:calc(100svh - 80px);padding-bottom:40px}}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:var(--tinta)}
+/* computador: texto e vídeo à esquerda, carrossel à direita; celular: o vídeo vem depois do carrossel */
+@media(min-width:980px){.topo{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;align-content:center;min-height:calc(100vh - 80px);min-height:calc(100svh - 80px);padding-bottom:32px}.topo>div{align-self:end}#filme{grid-column:1;align-self:start;max-width:460px}#projetos{grid-column:2;grid-row:1/span 2;align-self:center}.topo h1{font-size:clamp(38px,4vw,60px)}}
 
 #projetos{scroll-margin-top:16px}
 .trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:18px;background:var(--branco);box-shadow:0 30px 60px -40px rgba(23,24,28,.45),0 0 0 1px var(--linha)}
@@ -187,6 +189,9 @@ footer .caixa{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-co
 </div>
 <p class="nota">Criações minhas. Nomes e valores que aparecem são de exemplo.</p>
 </section>
+<video id="filme" controls playsinline preload="none" poster="video.jpg" width="1280" height="720" aria-label="Vídeo de apresentação, 1 minuto: seu cliente testa antes de te chamar">
+<source src="video.mp4" type="video/mp4">
+</video>
 </div>
 
 <section class="bloco" id="ideia">
